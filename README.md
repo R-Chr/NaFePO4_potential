@@ -38,7 +38,18 @@ Potential files for the ACE potential and training data and input files
 
 ## Citation
 If you use this data or code in your research, please cite our paper:
-- Christensen R, Persson KA, Smedskjær MM. Structural origin of disorder-induced ion conduction in NaFePO4 cathode materials. ChemRxiv. 2025; doi:10.26434/chemrxiv-2025-9sf4n  This content is a preprint and has not been peer-reviewed.
+
+```bibtex
+@Article{D5TA02295A,
+  author ="Christensen, Rasmus and Persson, Kristin A. and Smedskjaer, Morten M.",
+  title  ="Structural origin of disorder-induced ion conduction in NaFePO4 cathode materials",
+  journal  ="J. Mater. Chem. A",
+  year  ="2025",
+  pages  ="-",
+  publisher  ="The Royal Society of Chemistry",
+  doi  ="10.1039/D5TA02295A",
+  url  ="http://dx.doi.org/10.1039/D5TA02295A",}
+```
 
 ## Funding
 This work was supported by the Danish Data Science Academy, which in turn is funded by the Novo Nordisk Foundation (NNF21SA0069429) and VILLUM FONDEN (40516).
